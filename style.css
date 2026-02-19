@@ -1,0 +1,148 @@
+@font-face {
+    font-family: 'Inter';
+    src: url('./fonts/Inter-Regular.woff2') format('woff2'),
+        url('./fonts/Inter-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('./fonts/Inter-Italic.woff2') format('woff2'),
+        url('./fonts/Inter-Italic.woff') format('woff');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Inter;
+}
+
+#main {
+    max-width: 500px;
+    max-height: 600px;
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    border-radius: 1rem;
+    border: 1px solid black;
+    margin: clamp(2rem, 2vh, 4rem) auto;
+}
+
+#progressContainer {
+    background-color: rgb(228, 228, 228);
+    max-width: 500px;
+    border-radius: 0.8rem;
+    padding: 1rem;
+    margin: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    position: relative;
+}
+
+#progressWrapper {
+    width: 100%;
+    background-color: rgb(200, 200, 200);
+    border-radius: 0.5rem;
+    padding: 5px;
+    display: flex;
+    justify-content: flex-start;
+}
+
+#progress {
+    background-color: black;
+    width: 5%;
+    height: 50px;
+    border-radius: 0.5rem;
+
+    transition: 0.3s ease;
+}
+
+#flashcardCount {
+    display: flex;
+    justify-content: end;
+    align-items: end;
+    margin: 0.5rem 0 0 0;
+}
+
+#flashcardMainWindow {
+    background-color: rgb(228, 228, 228);
+    min-height: 70px;
+    max-height: 150px;
+    border-radius: 0.8rem;
+    margin: 0.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#questionText {
+    padding: 0.5rem;
+    margin: 0;
+}
+
+#lowerNavigationBar {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(228, 228, 228);
+    margin: 0.5rem;
+    border-radius: 0.8rem;
+    padding: 0.5rem 2rem;
+}
+
+.lowerBtn {
+    background-color: rgb(0, 109, 198);
+    color: white;
+    padding: 0.7rem 1.4rem;
+    border: none;
+    border-radius: 4rem;
+    font-weight: 600;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.1);
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.lowerBtn:hover {
+    transform: scale(1.04);
+    box-shadow: 0px 12px 25px rgba(0,0,0,0.15);
+}
+
+#show-hideAnswerBtn {
+    position: relative;
+    border: none;
+    background-color: rgb(228, 228, 228);
+    font-weight: 600;
+    padding: 8px 16px;
+    margin: 0;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#show-hideAnswerBtn::after {
+    opacity: 0;
+    content: "";
+    position: absolute;
+    top: 75%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 90px;
+    height: 1px;
+    background-color: black;
+
+    transition: 0.2s ease;
+}
+
+#show-hideAnswerBtn:hover::after {
+    opacity: 1;
+}

@@ -1,0 +1,22 @@
+[
+    {"id": "1", "question": "When was the first business ever opened?", "answer": "The oldest known business is Kongō Gumi in Japan, started in 578 AD."},
+    {"id": "2", "question": "Who owns Amazon?", "answer": "Amazon was founded by Jeff Bezos, who was its main owner until he stepped down as CEO in 2021."},
+    {"id": "3", "question": "What is the most valuable brand in the world?", "answer": "Apple is currently the most valuable brand, worth hundreds of billions of dollars."},
+    {"id": "4", "question": "What was the first public company?", "answer": "The Dutch East India Company, started in 1602, is considered the first publicly traded company."},
+    {"id": "5", "question": "Who invented modern marketing?", "answer": "Philip Kotler is often called the father of modern marketing."},
+    {"id": "6", "question": "What is the largest company by revenue?", "answer": "As of 2025, Walmart is the largest company by annual revenue."},
+    {"id": "7", "question": "What is a startup?", "answer": "A startup is a new business designed to grow quickly and solve a problem in the market."},
+    {"id": "8", "question": "What is the biggest social media company?", "answer": "Meta (formerly Facebook) owns the largest social media platforms, including Facebook, Instagram, and WhatsApp."},
+    {"id": "9", "question": "Who owns Tesla?", "answer": "Tesla is owned and led by Elon Musk, who is its CEO and largest shareholder."},
+    {"id": "10", "question": "What is the richest company ever?", "answer": "Apple is the richest company in history by market value, over $3 trillion at its peak."},
+    {"id": "11", "question": "What is the oldest stock exchange?", "answer": "The Amsterdam Stock Exchange, started in 1602, is the oldest stock exchange in the world."},
+    {"id": "12", "question": "Who created the first fast-food chain?", "answer": "White Castle, founded in 1921 in the USA, is the first major fast-food chain."},
+    {"id": "13", "question": "What is the psychology behind pricing?", "answer": "Businesses use techniques like $9.99 instead of $10 to make prices seem lower, called psychological pricing."},
+    {"id": "14", "question": "Which company owns YouTube?", "answer": "YouTube is owned by Google, which is part of Alphabet Inc."},
+    {"id": "15", "question": "What is a monopoly?", "answer": "A monopoly is when one company controls an entire market with no real competition."},
+    {"id": "16", "question": "Who founded Microsoft?", "answer": "Microsoft was founded by Bill Gates and Paul Allen in 1975."},
+    {"id": "17", "question": "What is the largest e-commerce company?", "answer": "Amazon is the largest e-commerce company in the world by revenue and reach."},
+    {"id": "18", "question": "What is a unicorn in business?", "answer": "A unicorn is a private startup company valued at over $1 billion."},
+    {"id": "19", "question": "Which company owns Pixar?", "answer": "Pixar is owned by The Walt Disney Company."},
+    {"id": "20", "question": "What is the fastest-growing company ever?", "answer": "Facebook grew to 1 billion users faster than any company in history."}
+]
